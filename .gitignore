@@ -1,0 +1,50 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_convert/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs and databases
+*.log
+*.sqlite
+*.db
+
+# Python tooling
+.mypy_cache/
+.pytest_cache/
+.coverage*
+
+# IDE/editor
+.vscode/
+.idea/
+*.code-workspace
+
+# Images and data caches (optional)
+*.cache/
+
+# OS/Editor temp files
+*~
+~$*
+Thumbs.db
+
